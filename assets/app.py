@@ -18,3 +18,10 @@ def guardar_alumnos(lista):
     with open(ARCHIVO, "w", encoding="utf-8") as f:
         for alumno in lista:
             f.write(alumno + "\n")
+
+
+
+def guardar_alumnos(lista):
+    with open(ARCHIVO, "w", encoding="utf-8") as f:
+        for alumno in lista:
+            f.write(alumno + "\n")
