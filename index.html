@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="{{ url_for('static', filename='estilos.css') }}">
+    <link rel="stylesheet" href="static/stylos.css">
+</head>
+<body>
+    <header>
+        <h1>Plataforma de Coordinación Educativa</h1>
+        <p class="subtitulo">Gestión de alumnos y seguimiento académico</p>
+    </header>
+
+    <main class="container">
+        <section class="formulario">
+            <h2>Registrar nuevo alumno</h2>
+            <form action="{{ url_for('crear') }}" method="post">
+                <input type="text" name="nombre" placeholder="Nombre del alumno" required>
+                <button type="submit">Agregar</button>
+            </form>
+        </section>
+</body>
+</html>
