@@ -11,3 +11,10 @@ def leer_alumnos():
 
     with open(ARCHIVO, "r", encoding="utf-8") as f:
         return [linea.strip() for linea in f if linea.strip()]
+
+
+
+def guardar_alumnos(lista):
+    with open(ARCHIVO, "w", encoding="utf-8") as f:
+        for alumno in lista:
+            f.write(alumno + "\n")
